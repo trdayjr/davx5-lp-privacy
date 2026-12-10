@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DAVx⁵ LP Privacy</title>
+<style>
+:root{--bg:#f7f8f8;--fg:#1d2224;--muted:#59636a;--rule:#d9dee0;--accent:#2c6e7f;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#141819;--fg:#e4e8e9;--muted:#9aa6ab;--rule:#2b3336;--accent:#7cc0d0;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.65 "Segoe UI",system-ui,-apple-system,sans-serif;padding:48px max(16px,env(safe-area-inset-right)) 64px max(16px,env(safe-area-inset-left))}
+main{max-width:38rem;margin:0 auto;display:grid;gap:28px}
+header{display:grid;gap:6px;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+.eyebrow{font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:2rem;line-height:1.15;margin:0}h2{font-size:1.15rem;margin:0 0 6px}
+p,ul{margin:0}ul{padding-left:1.2rem;display:grid;gap:6px}.meta{color:var(--muted);font-size:14px}
+code{font:14px/1.4 ui-monospace,Menlo,monospace;background:var(--rule);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <span class="eyebrow">Privacy policy</span>
+    <h1>DAVx⁵ LP</h1>
+    <p class="meta">Package <code>com.tday.davx5</code> · Last updated 10 December 2026</p>
+  </header>
+  <section>
+    <h2>What this app is</h2>
+    <p>DAVx⁵ LP is a personal, unpublished build of the open-source calendar and contacts sync app <a href="https://github.com/bitfireAT/davx5-ose">DAVx⁵</a>, renamed so it can run on one person's own phone. It is not distributed to anyone else and is not affiliated with bitfire, the makers of DAVx⁵.</p>
+  </section>
+  <section>
+    <h2>What it accesses</h2>
+    <p>When you sign in with Google, the app asks for these permissions:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/calendar</code>, to sync your Google calendars over CalDAV</li>
+      <li><code>https://www.googleapis.com/auth/carddav</code>, to sync your Google contacts over CardDAV</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Where your data goes</h2>
+    <ul>
+      <li>Calendar events and contacts move only between Google's servers and the phone the app is installed on.</li>
+      <li>The sign-in token is stored only on that phone.</li>
+      <li>No data is sent to the app's author or to any other server, and nothing is sold, shared, or used for advertising or analytics.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Removing access</h2>
+    <p>Uninstalling the app deletes its stored data from the phone. You can also revoke its access at any time from your Google Account under Security → Third-party apps with account access.</p>
+  </section>
+  <p class="meta"><a href="./">DAVx⁵ LP home</a></p>
+</main>
+</body>
+</html>
